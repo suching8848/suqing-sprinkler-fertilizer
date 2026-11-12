@@ -136,7 +136,11 @@ function F.start()
     if not F.singlePlayer() then return end
     Events.OnObjectAboutToBeRemoved.Remove(F.removed)
     Events.OnObjectAboutToBeRemoved.Add(F.removed)
-    if not string.match(getCore():getVersion(),"^42%.21%.") or not WPIso
+    local core = getCore()
+    local version = core and core.getGameAndBuildVersion and core:getGameAndBuildVersion()
+    if type(version) ~= "string"
+        or (not string.match(version, "^42%.21%.%d+$") and version ~= "42.22.2")
+        or not WPIso
         or not WPIso.GetSprinkler or not GetWPModData or not SPlantGlobalObject then
         print("[SQSF] Unsupported game/Water Pipes API; automation disabled")
         return

@@ -1,5 +1,9 @@
 # SuQing’s Irrigation Care Mod / 蘇清的灌溉养护模组
 
+## 42.22.2 offline compatibility candidate
+
+`1.0.1-rc.2` is a local candidate. The startup check retains B42.21 support and explicitly permits 42.22.2, with the existing Waterpipes source and farming API checks. Preserves all 11 care-pack and residue IDs and schema 3 irrigation records. In-game testing on 42.22.2 is pending. The release notes below cover the published version.
+
 [中文](README.md) | English
 
 ![Irrigation Care cover](publishing/preview.png)

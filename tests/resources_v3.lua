@@ -1,5 +1,10 @@
 local F=SQSF
-F.start();check(F.ready,"compatible source startup")
+testBuild = "42.22.1"
+F.start();check(not F.ready,"unverified 42.22 build is rejected")
+testBuild = "42.21.0"
+F.start();check(F.ready,"42.21 startup remains supported")
+testBuild = "42.22.2"
+F.start();check(F.ready,"42.22.2 starts with compatible Waterpipes source")
 local function fresh(isPump)
     local o=isPump and pump(0,0) or sprinkler(0,0)
     return o,F.state(o,true)

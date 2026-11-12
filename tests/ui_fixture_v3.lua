@@ -4,7 +4,7 @@ local fontHeight=16
 function getTextManager()return {getFontHeight=function()return fontHeight end}end
 function setTestFontHeight(h)fontHeight=h end
 local screenWidth=1920
-function getCore()return {getVersion=function()return "42.21.0" end,getScreenWidth=function()return screenWidth end}end
+function getCore()return {getGameAndBuildVersion=function()return "42.22.2" end,getScreenWidth=function()return screenWidth end}end
 function setTestScreenWidth(w)screenWidth=w end
 local testMs=0
 function getTimestampMs()return testMs end

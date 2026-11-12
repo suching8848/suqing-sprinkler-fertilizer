@@ -1,5 +1,9 @@
 # 蘇清的灌溉养护模组 / SuQing’s Irrigation Care Mod
 
+## 42.22.2 离线适配候选
+
+`1.0.1-rc.2` 是本地候选。启动时保留 B42.21 支持，并明确允许 42.22.2，仍校验 Waterpipes 源码和农业接口。保留 11 个药剂包和余料物品 ID，以及 schema 3 的灌溉记录。 42.22.2 游戏内验收待完成。下方保留已发布版本说明。
+
 中文 | [English](README.en.md)
 
 ![Irrigation Care cover](publishing/preview.png)

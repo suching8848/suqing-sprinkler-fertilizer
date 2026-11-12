@@ -18,7 +18,7 @@ function getSandboxOptions() return {getOptionByName=function(_,name)
     if name == "PlantGrowingSeasons" then return {getValue=function() return growingSeasons end} end
     if nativeOptions[name] ~= nil then return {getValue=function() return nativeOptions[name] end} end
 end} end
-function getCore() return {getVersion=function() return "42.21.0" end} end
+function getCore() return {getGameAndBuildVersion=function() return "42.21.0" end} end
 function getText(key, ...) return key end
 function ZombRand() return 0 end
 farming_vegetableconf = {props={Carrots={harvestLevel=6}, ChineseFruit={harvestLevel=8}}}
