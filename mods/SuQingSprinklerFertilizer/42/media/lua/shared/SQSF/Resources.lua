@@ -298,12 +298,15 @@ function F.retiredUnits()
     table.sort(result,function(a,b)return tonumber(a.id)<tonumber(b.id) end)
     return result
 end
+function F.retireState(s)
+    for _,k in ipairs(F.ORDER) do s.stock[k]=math.floor(s.stock[k]/F.SCALE)*F.SCALE;s.switches[k]=false end
+    s.retired=true
+end
 function F.retire(object)
     if not F.singlePlayer() or not object or not object:getSquare() or object:getModData().silentRemove then return end
     local s,id=F.state(object,false)
     if not s then return end
-    for _,k in ipairs(F.ORDER) do s.stock[k]=math.floor(s.stock[k]/F.SCALE)*F.SCALE;s.switches[k]=false end
-    s.retired=true
+    F.retireState(s)
     local key=F.coord(s.x,s.y,s.z)
     if F.store().pumpIds[key]==id then F.store().pumpIds[key]=nil end
     print("[SQSF] Removed device "..id.." retained whole doses for collection in management window")

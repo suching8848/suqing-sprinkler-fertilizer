@@ -1,0 +1,12 @@
+name=蘇清的灌溉养护 · LiveWater / SuQing's Irrigation Care
+poster=poster.png
+icon=icon.png
+id=SuQingSprinklerFertilizerLiveWater
+require=batman_LiveWater
+loadModAfter=batman_LiveWater
+incompatible=\SuQingSprinklerFertilizer
+versionMin=42.22
+versionMax=42.22
+modversion=1.1.0-rc.1
+author=蘇清
+description=适配 LiveWater 的单人灌溉养护。管理水泵和喷灌器的药肥，支持普通与自动喷灌器。 Single-player crop care for LiveWater. Manage fertilizer and treatments in pumps and regular or automatic sprinklers.

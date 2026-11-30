@@ -1,9 +1,37 @@
-"""Validate package metadata, option bounds and cross-language keys/placeholders."""
-from pathlib import Path
+"""Validate both package variants, option bounds and cross-language labels."""
 import json, re, struct
 
-root = Path(__file__).resolve().parent.parent
-mod = root/'mods/SuQingSprinklerFertilizer'
+from package_sources import BACKEND_FILES, LIVE_WATER, ROOT, WATER_PIPES, read_package
+
+
+meta, source, package = read_package()
+root = ROOT
+mod = root/'mods'/WATER_PIPES
+version = meta['version']
+assert meta['workshop_id'] == '3831881094'
+assert meta['required_workshop_ids'] == []
+
+requirements = {WATER_PIPES: ('Waterpipes', '3546314080', '42.21'),
+                LIVE_WATER: ('batman_LiveWater', '3842634322', '42.22')}
+for mod_id, (dependency, workshop_id, version_min) in requirements.items():
+    variant = meta['variants'][mod_id]
+    assert variant['require'] == dependency and variant['required_workshop_id'] == workshop_id
+    info_name = f'{mod_id}/42/mod.info'
+    info = dict(line.split('=', 1) for line in package[info_name].decode('utf-8').splitlines() if line)
+    expected = {'id': mod_id, 'require': dependency, 'loadModAfter': dependency,
+                'versionMin': version_min, 'versionMax': '42.22', 'modversion': variant['version']}
+    assert all(info[key] == value for key, value in expected.items()), (mod_id, info, expected)
+    assert f'{mod_id}/42/{info["poster"]}' in package and f'{mod_id}/42/{info["icon"]}' in package
+    if mod_id == LIVE_WATER:
+        assert info['incompatible'] == '\\' + WATER_PIPES and variant['version'] == version
+
+common = {name.split('/', 1)[1]: data for name, data in source.items()
+          if name.startswith(WATER_PIPES + '/') and name.split('/', 1)[1] not in BACKEND_FILES}
+for name, data in common.items():
+    assert package[f'{LIVE_WATER}/{name}'] == data, (name, 'shared asset differs')
+for path in (root/'README.md', root/'README.en.md', root/'CHANGELOG.md'):
+    assert version in path.read_text(encoding='utf-8'), (path, 'version missing')
+
 media = mod/'42/media'
 translations = media/'lua/shared/Translate'
 files = sorted((translations/'EN').glob('*.json'))
@@ -26,15 +54,6 @@ for name, block in blocks:
     assert 'Sandbox_'+pairs['page'] in en
     assert 'Sandbox_'+pairs['translation'] in en
     assert 'Sandbox_'+pairs['translation']+'_tooltip' in en
-meta = json.loads((root/'publishing/workshop.json').read_text(encoding='utf-8'))
-version = meta['version']
-info = (mod/'42/mod.info').read_text(encoding='utf-8')
-assert 'id=SuQingSprinklerFertilizer' in info and 'require=Waterpipes' in info
-for file in [mod/'42/mod.info',media/'lua/shared/SQSF/Resources.lua',root/'README.md',root/'CHANGELOG.md',mod/'README.txt']:
-    assert version in file.read_text(encoding='utf-8'), (file,'version mismatch')
-assert meta['required_workshop_ids'] == ['3546314080']
-assert set(p.name for p in (root/'mods').iterdir()) == {'SuQingSprinklerFertilizer'}
-assert not any(p.suffix in ('.class','.java','.zip','.bin','.db') for p in mod.rglob('*') if p.is_file())
 items=(media/'scripts/SQSF_Items.txt').read_text(encoding='utf-8')
 recipes=(media/'scripts/SQSF_Recipes.txt').read_text(encoding='utf-8')
 item_blocks=dict(re.findall(r'item\s+(\w+)\s*\{([^}]+)\}',items))
@@ -78,5 +97,6 @@ for key in ('Irrigation','Mildew','Flies','Aphids','Slugs','Empty'):
     assert struct.unpack('>II',png[16:24])==(128,128)
     assert png[25]==6, (key,'must retain RGBA alpha')
 assert (media/'ui/CategoryIcon/SuQingIrrigation.png').read_bytes()==(media/'textures/Item_SQSF_Irrigation.png').read_bytes()
-print(json.dumps({'passed':True,'version':version,'translation_files':len(files)*3,'sandbox_options':len(blocks),
+print(json.dumps({'passed':True,'version':version,'variants':list(requirements),
+                  'shared_files':len(common),'translation_files':len(files)*3,'sandbox_options':len(blocks),
                   'recipes':24,'items':11,'rgba_icons':6,'small_pack_material_multiplier':1},ensure_ascii=False))

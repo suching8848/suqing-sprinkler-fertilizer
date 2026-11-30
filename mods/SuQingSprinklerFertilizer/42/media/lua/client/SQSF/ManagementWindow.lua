@@ -149,7 +149,8 @@ end
 function SQSFWindow:update()
     ISCollapsableWindow.update(self)
     if not self.rows then return end
-    if not F.singlePlayer() or not self.object:getSquare() or self.object:getObjectIndex()==-1 then self:close();return end
+    if not F.singlePlayer() or not self.object:getSquare() or self.object:getObjectIndex()==-1
+        or not F.deviceKind(self.object) then self:close();return end
     local now=getTimestampMs()
     if not self.nextRefresh or now>=self.nextRefresh then
         self:refreshNetwork();self:refreshSources();self.nextRefresh=now+750
@@ -297,7 +298,7 @@ function SQSFWindow:drawInspection()
 end
 function SQSFWindow:prerender()
     ISCollapsableWindow.prerender(self)
-    if not self.rows or not self.object:getSquare() then return end
+    if not self.rows or not self.object:getSquare() or not F.deviceKind(self.object) then return end
     self:drawHeader()
     if self.page=="network" then self:drawInspection() else self:drawResources() end
     if self.page~="network" then

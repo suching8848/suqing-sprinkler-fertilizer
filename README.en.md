@@ -1,26 +1,39 @@
 # SuQing’s Irrigation Care Mod / 蘇清的灌溉养护模组
 
-## 42.22.2 offline compatibility candidate
+[简体中文](README.md) · [English](README.en.md)
 
-`1.0.1-rc.2` is a local candidate. The startup check retains B42.21 support and explicitly permits 42.22.2, with the existing Waterpipes source and farming API checks. Preserves all 11 care-pack and residue IDs and schema 3 irrigation records. In-game testing on 42.22.2 is pending. The release notes below cover the published version.
+## 1.1.0-rc.1 · 2026-11-30
 
-[中文](README.md) | English
+This branch archives the LiveWater 1.0.3 source candidate. LiveWater 1.0.5 triggers the version guard and keeps plant care disabled. Workshop item 3831881094 currently distributes the Water Pipes 1.0.1-rc.2 release.
+
+Adds a LiveWater 1.0.3 care module. Enable Water Pipes or LiveWater and the matching care module for your save. Offline checks cover Build 42.22.2 single-player. The new interactions await in-game confirmation.
+
+## 1.1.0-rc.1 · LiveWater single-player candidate
+
+One install package provides two care variants. For a new save, choose the variant for your water network. Existing Water Pipes saves can keep the original Mod ID and read their existing stock and switches. The LiveWater candidate targets Project Zomboid 42.22.2 single-player with LiveWater 1.0.3. In-game testing is pending. Both variants share all 11 care-pack and residue IDs, 24 recipes and the management window. Each uses its own network devices and stock records.
+
+
 
 ![Irrigation Care cover](publishing/preview.png)
 
-A single-player Water Pipes add-on with pump-fed fertilizer and disease treatments, sprinkler reservoirs, a management window and refillable care packs. Current version: **1.0.0**, for **Project Zomboid Build 42.21 single-player**. The user reported normal play with the current version. The publication receipt completed on 2026-11-02 at 15:43 (Beijing time, UTC+8) records [Workshop item 3831881094](https://steamcommunity.com/sharedfiles/filedetails/?id=3831881094) as uploaded and verified public. The platform status query on 2026-11-03 at 17:39 (Beijing time, UTC+8) still returned public. Publication and status queries do not establish in-game acceptance.
+A single-player add-on with pump-fed fertilizer and disease treatments, sprinkler reservoirs, a management window and refillable care packs. The Water Pipes variant has been available since 1.0.0 and its published compatibility release is 1.0.1-rc.2. This repository can build the two-variant candidate locally. [Workshop item 3831881094](https://steamcommunity.com/sharedfiles/filedetails/?id=3831881094)
 
 ## Dependencies and companion patches
 
-- Required: [Water Pipes](https://steamcommunity.com/sharedfiles/filedetails/?id=3546314080), Workshop ID `3546314080`, Mod ID `Waterpipes`. Load this add-on after Waterpipes.
-- This add-on's fixed Mod ID is `SuQingSprinklerFertilizer`. Batch Farming, Neat Crafting and other SuQing mods are not required. The Neat Crafting category icon is an optional UI integration.
+| Water network | Care variant | Single-player builds |
+| --- | --- | --- |
+| [Water Pipes](https://steamcommunity.com/sharedfiles/filedetails/?id=3546314080) · `Waterpipes` | `SuQingSprinklerFertilizer` | Build 42.21 / 42.22.2 |
+| [LiveWater](https://steamcommunity.com/sharedfiles/filedetails/?id=3842634322) · `batman_LiveWater` | `SuQingSprinklerFertilizerLiveWater` | Build 42.22.2 |
+
+Enable the selected water network and its matching care variant. LiveWater provides its own LiveWire power integration and optional first-person models. The Neat Crafting category icon is an optional UI integration.
+
 - [SuQing's Patch Collection](https://github.com/suching8848/suqing-project-zomboid-patches/) contains separate optional mods. Its `SuQingBatchFarmingMenu_4221` only filters Batch Farming menus; it is relevant when using Batch Farming and does not supply this add-on's pump, resource or crop-care logic.
 
 ## Installation and upgrading
 
 1. Fully exit the game and back up the target save before changing an installed version.
-2. Copy `mods/SuQingSprinklerFertilizer` into your user `Zomboid/mods` directory. Enable `Waterpipes` and this add-on in the intended single-player save, with this add-on after Waterpipes. Retain the existing Mod ID when upgrading, and install only one copy of that ID.
-3. Restart the game. The mod migrates 0.1/0.2 stock, switches, Farming levels and stored old spray bottles. New resource switches default to off; sprinkler network reception defaults to on.
+2. Extract the selected variant directory from the install ZIP to your user `Zomboid/mods` directory. Use one installation source per Mod ID. Build the complete ZIP from the repository with `python tools/build_release.py`.
+3. Keep `SuQingSprinklerFertilizer` for existing Water Pipes care saves. It migrates 0.1/0.2 stock, switches, Farming levels and stored old spray bottles. New resource switches default to off and sprinkler network reception defaults to on.
 
 The crafting category is **SuQing Irrigation Upgrades**. Existing pumps and sprinklers can be managed directly; no physical upgrade component is required.
 
@@ -32,7 +45,7 @@ Each resource holds **200 doses per sprinkler** or **1000 per pump**. Fertilizer
 
 Network supply is consumed only when a sprinkler actually waters crops. It follows pipe ports, floors, branches and valves. A pump with no water, a stopped pump or a disconnected route cannot supply care; only water and tainted-water sources qualify. Network stock has priority, then enabled local stock. Multiple pumps are considered in stable device-ID order; one operation is not split across insufficient sources.
 
-Care affects a same-floor circle with radius 5. Fertilizer is used only on eligible living crops with vanilla fertilizer state zero. Treatment requires the corresponding disease and uses the original farming effects, normally reducing it by 10 plus the supplier's Farming level. Later watering cycles may treat it again. The add-on grants no extra experience and does not change vanilla watering, yields or manual farming. Healthy crops, missing water and missing stock consume nothing. Overlapping sprinklers process each crop/resource once per cycle and avoid queued manual or batch care actions.
+Water Pipes care affects a same-floor circle with radius 5. LiveWater's regular and automatic sprinklers use the range configured by LiveWater, a same-floor 5×5 area by default. Drip lines keep their native watering function. Fertilizer is used only on eligible living crops with vanilla fertilizer state zero. Treatment requires the corresponding disease and uses the original farming effects, normally reducing it by 10 plus the supplier's Farming level. Later watering cycles may treat it again. The add-on grants no extra experience and does not change vanilla watering, yields or manual farming. Healthy crops, missing water and missing stock consume nothing. Overlapping sprinklers process each crop/resource once per cycle and avoid queued manual or batch care actions. LiveWater remembers processing in the same in-game ten-minute window across save and reload.
 
 ## Network view and per-project controls
 
@@ -90,7 +103,7 @@ Before disabling, switch off care, reclaim device and pending recovery stocks, a
 
 The repository retains mod files, tools, tests, docs, generated icon prompts and publishing metadata. Local validation outputs, release ZIPs, compiler caches and private settings are excluded from Git. Six transparent 128×128 icons were generated with image_gen from the user's reference concept and the other SuQing mods' style; [prompts](art/icon-prompts.json) are retained.
 
-Thanks to Water Pipes author Slayer. This independent add-on does not bundle game, Water Pipes or Batch Farming source code or artwork. No open-source license has been assigned. The existing Git history is retained. The recorded Workshop publication status for 1.0.0 is described above.
+Thanks to Water Pipes author Slayer and the LiveWater author. The add-on ships its own care code and artwork. No open-source license has been assigned.
 
 ## Related projects and setup snapshot
 

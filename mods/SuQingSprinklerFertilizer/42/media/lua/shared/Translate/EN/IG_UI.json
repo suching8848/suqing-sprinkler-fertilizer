@@ -56,6 +56,8 @@
   "IGUI_SQSF_PumpRunning": "Pump on / water available",
   "IGUI_SQSF_PumpStopped": "Pump off",
   "IGUI_SQSF_PumpDry": "No usable water source",
+  "IGUI_SQSF_LiveWaterPumped": "Last cycle: pump delivered fluid",
+  "IGUI_SQSF_LiveWaterIdle": "Last cycle: no pump output",
   "IGUI_SQSF_PulseWet": "Latest water cycle: received water",
   "IGUI_SQSF_PulseDry": "Latest water cycle: no water",
   "IGUI_SQSF_PulseUnknown": "Latest water cycle: not observed",

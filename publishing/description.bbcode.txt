@@ -1,17 +1,19 @@
 [h1]蘇清的灌溉养护模组[/h1]
-[b]1.0.1-rc.2 · B42.21 / B42.22.2 · 单人[/b]
-B42.22.2 离线通过，实机待测。
-为Water Pipes增加水泵集中供肥供药、喷洒器自动养护、管理窗口和可重复装填药剂包。现有设备可直接管理，无需制作升级组件。这下是真的解放双手了，做的最满意的一个，直接半自动耕地了，可以加个批量农业直接爽飞。
+[b]同包候选 1.1.0-rc.1 · 单人[/b]
+为 Water Pipes 或 LiveWater 增加水泵集中供肥供药、自动养护、管理窗口和可重复装填的药剂包。现有设备可直接管理。
 [h2]前置与用法[/h2]
-必需：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3546314080]Water Pipes[/url]（Mod ID：Waterpipes）。
-本模组ID：[b]SuQingSprinklerFertilizer[/b]，在Waterpipes后加载。
+按水路选择一组启用。已有 Water Pipes 养护存档继续使用原子模组。
+[list]
+[*]Water Pipes · B42.21 / B42.22.2：启用 [b]Waterpipes[/b] 和 [b]SuQingSprinklerFertilizer[/b]。[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3546314080]订阅 Water Pipes[/url]
+[*]LiveWater 1.0.3 · B42.22.2：启用 [b]batman_LiveWater[/b] 和 [b]SuQingSprinklerFertilizerLiveWater[/b]。游戏内验收待完成。[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842634322]订阅 LiveWater[/url]
+[/list]
 右键水泵／喷洒器→[b]管理水泵／喷洒器养护[/b]，可按份数加料、装满或取回，只使用随身包内未收藏材料。新设备养护默认关闭，需自行开启。
 [h2]主要功能[/h2]
 [list]
 [*]化肥、霉菌、虫害、蚜虫、蛞蝓独立计量与控制。喷洒器每类[b]200份[/b]，水泵每类[b]1000份[/b]。
 [*]连通管网上实际喷水时，优先用水泵库存，再用已开启本机库存；无水、停泵或断管时不用该泵。
 [*]水泵旁可查看连接喷洒器，分别设置每项养护与泵供。养护关闭则全部停用该项；只关闭泵供仍可用本机库存。远处仅改设置，加料／取回仍需靠近设备。
-[*]覆盖同层半径[b]5格[/b]，使用原版农业效果。健康作物、缺料、无水不耗对应材料；重叠喷洒去重，避让排队中的手动／批量养护，不额外发经验。
+[*]Water Pipes 覆盖同层半径 [b]5 格[/b]。LiveWater 普通与自动喷灌器沿用上游范围，默认同层 [b]5×5 格[/b]，滴灌带继续负责浇水。两支使用原版农业效果，重叠喷洒去重，避让排队中的手动／批量养护。
 [/list]
 [h2]药剂包与消耗[/h2]
 制作分类：[b]蘇清的水泵灌溉器升级[/b]。50／200份包首次用1／2块木板，药材用原版1／4倍；霉菌用奶1／4L、不另加水，其他用水1／4L。虫害支持香烟、散烟草、嚼烟，另有盐制蛞蝓药。共[b]24个制作／装填配方[/b]，不用额外喷壶、锅桶、工具或杂志。
@@ -23,25 +25,24 @@ B42.22.2 离线通过，实机待测。
 不依赖Batch Farming、Neat Crafting或其他蘇清模组；批量农耕菜单筛选是另一个可选补丁。支持沿用原版农业方法的作物，不支持堆肥或联机，不承诺所有模组作物。
 保持相同Mod ID升级，旧库存和开关沿用迁移；不要同时安装同ID的本地／工坊副本。停用前回收设备及待回收库存，并处理自定义满包／空包。[b]使用0.3及之后库存格式保存的存档不可直接覆盖降回0.2。[/b]
 [h2]作者搭配与使用反馈[/h2]
-作者于2026-11-02反馈当前单人游玩正常；不代表所有模组作物、迁移、搬移或保存重进组合均逐项实测。
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3823981387]作者单人档合集：查看与订阅[/url]。部分独立本地补丁需另行安装。
-[url=https://github.com/suching8848/suqing-sprinkler-fertilizer]GitHub源码与完整中英说明[/url] · [url=https://github.com/suching8848/suqing-project-zomboid-patches]可选补丁及条件[/url]
-感谢Water Pipes作者Slayer。本扩展不打包上游源码与美术；封面、图标依据作者角色概念使用image_gen制作。
+感谢 Water Pipes 作者 Slayer 和 LiveWater 作者。封面、图标依据作者角色概念使用 image_gen 制作。
 [hr][/hr]
 [h1]SuQing's Irrigation Care[/h1]
-[b]1.0.1-rc.2 · B42.21 / B42.22.2 · Single-player[/b]
-B42.22.2 offline-validated. Gameplay testing pending.
-Adds pump-fed fertilizer/treatments, automatic sprinkler care, a management window and refillable packs to Water Pipes. Existing devices work directly without upgrade components.
+[b]Two-variant candidate 1.1.0-rc.1 · Single-player[/b]
+Adds pump-fed fertilizer and treatments, automatic sprinkler care, a management window and refillable packs to Water Pipes or LiveWater. Manage existing devices directly.
 [h2]Requirement and use[/h2]
-Required: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3546314080]Water Pipes[/url] (Mod ID: Waterpipes).
-This add-on's ID is [b]SuQingSprinklerFertilizer[/b]; load it after Waterpipes.
+Enable the pair for your water network. Keep the original care variant for existing Water Pipes care saves.
+[list]
+[*]Water Pipes · B42.21 / B42.22.2: enable [b]Waterpipes[/b] with [b]SuQingSprinklerFertilizer[/b]. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3546314080]Subscribe to Water Pipes[/url]
+[*]LiveWater 1.0.3 · B42.22.2: enable [b]batman_LiveWater[/b] with [b]SuQingSprinklerFertilizerLiveWater[/b]. In-game testing is pending. [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842634322]Subscribe to LiveWater[/url]
+[/list]
 Right-click a pump/sprinkler to manage care. Add a dose count, fill or recover stock using non-favorite carried materials. New devices start with care OFF; enable desired resources.
 [h2]Main features[/h2]
 [list]
 [*]Fertilizer, mildew, flies, aphids and slugs have separate stocks and controls: [b]200 doses per resource per sprinkler[/b], [b]1000 per pump[/b].
 [*]While connected sprinklers actually water, pump stock is used first, followed by enabled local stock. Dry, stopped or disconnected pumps are not consumed.
 [*]At the pump, inspect connected sprinklers and adjust each resource's care and pump-input switches. Care OFF stops that resource entirely; pump input OFF can leave local supply active. Remote controls change settings only; adding/recovering requires approaching the device.
-[*]Covers a [b]five-tile radius on the same floor[/b] with vanilla farming effects. Healthy crops, missing stock and absent water do not consume the corresponding resource. Overlaps are deduplicated and queued manual/batch care is respected. No extra XP is added.
+[*]Water Pipes covers a [b]five-tile radius on the same floor[/b]. LiveWater regular and automatic sprinklers use its configured range, [b]5×5 tiles[/b] by default. Drip lines continue watering. Both variants use vanilla farming effects, deduplicate overlaps and respect queued manual/batch care.
 [/list]
 [h2]Packs and consumption[/h2]
 Use the separate SuQing irrigation crafting category. Initial 50- and 200-dose packs use 1 and 2 planks, with 1× and 4× vanilla ingredients respectively. Mildew uses 1 or 4 L milk without extra water; other treatments use 1 or 4 L water. Fly treatment supports cigarettes, loose tobacco or chewing tobacco, with an added salt recipe for slugs. There are [b]24 making/refill recipes[/b], requiring no extra spray bottle, pot, bucket, tool or magazine.
@@ -53,7 +54,5 @@ Dismantled stock goes to a separate recovery page, claimable at another device. 
 Batch Farming, Neat Crafting and other SuQing mods are not required. The Batch Farming menu filter is a separate optional patch. Supports crops using vanilla farming methods; no compost or multiplayer support, and not every mod crop is guaranteed.
 Update using the same Mod ID, retaining stock/switch migration. Keep one local or Workshop source per ID. Before removal, recover device/pending stocks and deal with custom full/empty packs. [b]Do not directly downgrade a save using the 0.3-or-later stock format to 0.2.[/b]
 [h2]Author's setup and feedback[/h2]
-On 2026-11-02 the author reported normal current single-player play. This does not establish that every mod crop, migration, movement or save/reload combination has been tested.
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3823981387]Author's single-player collection: view and subscribe[/url]. Some independent local patches require separate installation.
-[url=https://github.com/suching8848/suqing-sprinkler-fertilizer]GitHub source and full bilingual guide[/url] · [url=https://github.com/suching8848/suqing-project-zomboid-patches]Optional patches and requirements[/url]
-Thanks to Slayer, creator of Water Pipes. No upstream code/art is bundled. Cover/icons were made with image_gen from the author's character concept.
+Thanks to Slayer, creator of Water Pipes, and the LiveWater author. Cover and icons were made with image_gen from the author's character concept.
+[url=https://github.com/suching8848/suqing-sprinkler-fertilizer]中英说明 / Full guide[/url]

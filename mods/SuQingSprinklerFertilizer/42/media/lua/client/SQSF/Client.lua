@@ -72,6 +72,7 @@ end
 function F.queueLoad(player,object,kind,maximum)
     if F.busy(player,object) or not F.near(player,object) then return end
     local state=F.state(object,true)
+    if not state then return end
     local room=F.capacity(state)-state.stock[kind]/F.SCALE
     local remaining=math.min(math.floor(room),math.floor(maximum))
     local planned={}
@@ -90,12 +91,17 @@ function F.queueLoad(player,object,kind,maximum)
         ISTimedActionQueue.add(SQSFAction:new(player,object,"load",kind,entry.item,entry.amount))
     end
 end
+local function waterPipesDeviceAt(square)
+    if not WPIso then return end
+    return (WPIso.GetPump and WPIso.GetPump(square)) or (WPIso.GetSprinkler and WPIso.GetSprinkler(square))
+end
 function F.menu(playerIndex,context,worldobjects,test)
-    if test or not F.singlePlayer() or not WPIso then return end
+    if test or not F.singlePlayer() then return end
+    local deviceAt=F.deviceAt or waterPipesDeviceAt
     local player,object=getSpecificPlayer(playerIndex),nil
     for _,candidate in ipairs(worldobjects) do
         local square=candidate:getSquare()
-        if square then object=(WPIso.GetPump and WPIso.GetPump(square)) or (WPIso.GetSprinkler and WPIso.GetSprinkler(square)) end
+        if square then object=deviceAt(square) end
         if object then break end
     end
     if object and player then

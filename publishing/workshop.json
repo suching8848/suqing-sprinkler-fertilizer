@@ -1,21 +1,35 @@
 {
   "title": "蘇清的灌溉养护模组 | SuQing's Irrigation Care",
-  "version": "1.0.1-rc.2",
+  "version": "1.1.0-rc.1",
   "workshop_id": "3831881094",
   "mod_id": "SuQingSprinklerFertilizer",
-  "required_workshop_ids": [
-    "3546314080"
-  ],
+  "required_workshop_ids": [],
+  "variants": {
+    "SuQingSprinklerFertilizer": {
+      "version": "1.0.1-rc.2",
+      "require": "Waterpipes",
+      "required_workshop_id": "3546314080"
+    },
+    "SuQingSprinklerFertilizerLiveWater": {
+      "version": "1.1.0-rc.1",
+      "require": "batman_LiveWater",
+      "required_workshop_id": "3842634322"
+    }
+  },
   "tags": [
     "Build 42",
     "Farming",
     "QoL"
   ],
-  "status": "verified_public",
+  "status": "source_candidate_only",
   "preview": "publishing/preview.png",
-  "visibility": "public",
+  "visibility": "private",
   "github": "https://github.com/suching8848/suqing-sprinkler-fertilizer",
   "appid": 108600,
-  "content_tree_sha256": "625d85def6cd8c5d5be73d90bd1ac71ed7cd5378e1c762f7e664571e1266b46f",
-  "verified_at": "2026-11-12T16:25:09.467113+08:00"
+  "published_item": {
+    "id": "3831881094",
+    "visibility": "public",
+    "version": "1.0.1-rc.2",
+    "includes_livewater_candidate": false
+  }
 }

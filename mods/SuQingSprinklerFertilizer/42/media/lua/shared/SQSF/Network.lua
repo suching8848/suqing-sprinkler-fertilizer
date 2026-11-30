@@ -1,4 +1,4 @@
-require "SQSF/Resources"
+require "SQSF/Care"
 local F=SQSF
 local directions={n={0,-1,0,"s"},s={0,1,0,"n"},w={-1,0,0,"e"},e={1,0,0,"w"},u={0,0,1,"d"},d={0,0,-1,"u"}}
 local shapes={ne=true,se=true,sw=true,nw=true,ns=true,we=true,nd=true,sd=true,wd=true,ed=true,
@@ -93,14 +93,4 @@ function F.connectedSources(sprinkler,net)
     end
     table.sort(result,function(a,b)return tonumber(a.id)<tonumber(b.id) end)
     return result
-end
-function F.chooseSource(localState,sources,kind,cost)
-    if localState and localState.projectDisabled and localState.projectDisabled[kind] then return end
-    if F.networkEnabled(localState,kind) then
-        for _,entry in ipairs(sources) do
-            local s=entry.state
-            if s.switches[kind] and s.stock[kind]>=cost then return s,"Pump",entry.key end
-        end
-    end
-    if localState and localState.switches[kind] and localState.stock[kind]>=cost then return localState,"Local" end
 end

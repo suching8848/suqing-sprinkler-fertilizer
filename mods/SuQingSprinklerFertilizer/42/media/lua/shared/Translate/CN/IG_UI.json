@@ -56,6 +56,8 @@
   "IGUI_SQSF_PumpRunning": "水泵运行／水源可用",
   "IGUI_SQSF_PumpStopped": "水泵停机",
   "IGUI_SQSF_PumpDry": "无可用水源",
+  "IGUI_SQSF_LiveWaterPumped": "最近周期：水泵已泵送",
+  "IGUI_SQSF_LiveWaterIdle": "最近周期：水泵无输出",
   "IGUI_SQSF_PulseWet": "最近供水周期：收到水",
   "IGUI_SQSF_PulseDry": "最近供水周期：未收到水",
   "IGUI_SQSF_PulseUnknown": "最近供水周期：尚无记录",
