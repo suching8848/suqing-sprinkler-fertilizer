@@ -1,10 +1,21 @@
 # 蘇清的灌溉养护模组 / SuQing’s Irrigation Care Mod
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3831881094 · 1.0.1-rc.3+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3831881094) · [SHA-256](publishing/42.23.0-3831881094.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。同步喷灌管理窗口及资源处理修复。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
+
 ## 42.22.2 离线适配候选
 
 `1.0.1-rc.2` 是本地候选。启动时保留 B42.21 支持，并明确允许 42.22.2，仍校验 Waterpipes 源码和农业接口。保留 11 个药剂包和余料物品 ID，以及 schema 3 的灌溉记录。 42.22.2 游戏内验收待完成。下方保留已发布版本说明。
 
-中文 | [English](README.en.md)
 
 ![Irrigation Care cover](publishing/preview.png)
 

@@ -1,0 +1,16 @@
+{
+  "app_id": 108600,
+  "workshop_id": "3831881094",
+  "version": "1.0.1-rc.3+b42.23.0",
+  "workshop_manifest": "13578550357673376",
+  "content_tree_sha256": "d7fc6270c7b679b78486bda6d14b6e6b7565cfba48a161912752a36dcd2643d6",
+  "mod_versions": {
+    "SuQingSprinklerFertilizer": "1.0.1-rc.3"
+  },
+  "content_bytes": 2306379,
+  "content_file_count": 76,
+  "verified_at_bjt": "2026-12-15 00:21:18",
+  "published_at_bjt": "2026-12-15 00:18:51",
+  "anonymous_download_matches": true,
+  "in_game_tested": false
+}

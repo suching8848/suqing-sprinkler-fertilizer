@@ -1,0 +1,155 @@
+{
+  "SuQingSprinklerFertilizer": {
+    "folder": "mods/SuQingSprinklerFertilizer/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "cae9a6a2590b86999366e0ca6f0e0e274084d6a20f501af5346b33a5d539244a",
+        "bytes": 93887
+      },
+      "mod.info": {
+        "sha256": "2ee5643dde312dcdbe3a6bc13abdee04d7d82dd39743367134dc5b8905e67b12",
+        "bytes": 655
+      },
+      "poster.png": {
+        "sha256": "5826ecfe658e3c1499acb68ce779a80f695c5b1dd1f0ff7b04def88a3843cd44",
+        "bytes": 738365
+      },
+      "media/sandbox-options.txt": {
+        "sha256": "f1bfa4ecb4b443cc2bd3d2d53ec99ad5924fb1d1343dd40034588a8292f2c5e1",
+        "bytes": 1128
+      },
+      "media/scripts/SQSF_Items.txt": {
+        "sha256": "1bed48be827a97198b391890abf1fb78e0ebb2a237c2db5d73f2887e077c06fb",
+        "bytes": 3578
+      },
+      "media/scripts/SQSF_Recipes.txt": {
+        "sha256": "eebd3018dfea6d0358a62089fb63d597087b63dd24a6708b8cb3279230fd5090",
+        "bytes": 12879
+      },
+      "media/textures/Item_SQSF_Aphids.png": {
+        "sha256": "aefb0eecd7363797f63f63041f214708511102ef9cb63b9761895e8ff4df4435",
+        "bytes": 27043
+      },
+      "media/textures/Item_SQSF_Empty.png": {
+        "sha256": "a529dcc62b6fed67b1d644334aefa4a3b5d58a8d518f70678ec33ce17a18f90f",
+        "bytes": 31433
+      },
+      "media/textures/Item_SQSF_Flies.png": {
+        "sha256": "a075c55e4d00f75ce15136d613011ef5f940980ca6c577fc1f2a0b842afc48d1",
+        "bytes": 32113
+      },
+      "media/textures/Item_SQSF_Irrigation.png": {
+        "sha256": "bef2cf78b40f1e16e4f112810dad34bb91149de5c8c11c89a3062a0cdc5f17c3",
+        "bytes": 29085
+      },
+      "media/textures/Item_SQSF_Mildew.png": {
+        "sha256": "ce591c230f9078d83e457c884461fcdffe5d0444945e7a13e63f1f075abc5e3d",
+        "bytes": 30756
+      },
+      "media/textures/Item_SQSF_Slugs.png": {
+        "sha256": "543016eecd7480946f4289b604487e1c0410bcf2544fca4779d2a661a39f3eee",
+        "bytes": 30110
+      },
+      "media/ui/CategoryIcon/SuQingIrrigation.png": {
+        "sha256": "bef2cf78b40f1e16e4f112810dad34bb91149de5c8c11c89a3062a0cdc5f17c3",
+        "bytes": 29085
+      },
+      "media/lua/shared/SQSF/Core.lua": {
+        "sha256": "dfcaac7c706ce585ff8615c184ed46038e5b061a00124aebc4f0182b855c8d91",
+        "bytes": 7501
+      },
+      "media/lua/shared/SQSF/Network.lua": {
+        "sha256": "f4bb3162fd0f0bf33a8224b393c64109b96ec9f66ca614e764abc8ecf7cc6b68",
+        "bytes": 5170
+      },
+      "media/lua/shared/SQSF/Resources.lua": {
+        "sha256": "1d4cfa3c14278db1e0294fa916cebbc319ed6fc77e0f5cc4234c3c2830f45ff6",
+        "bytes": 16962
+      },
+      "media/lua/shared/Translate/CH/ContextMenu.json": {
+        "sha256": "586364fdae4c1fb540887edaa2ec919a1f3b0e4b4fcfdccbc5e0bdff477a05f0",
+        "bytes": 69
+      },
+      "media/lua/shared/Translate/CH/IG_UI.json": {
+        "sha256": "501acec4738ec98804ec95a6b9c3829764921e8efb20e21d18af6e47ca5fb8e8",
+        "bytes": 5927
+      },
+      "media/lua/shared/Translate/CH/ItemName.json": {
+        "sha256": "bafdfb2d1b5b90fa68624b5f4713b2d9386917a293536bbb91e23152611d75a3",
+        "bytes": 615
+      },
+      "media/lua/shared/Translate/CH/Recipes.json": {
+        "sha256": "dcc1054b4cb1543712989b549634d86ac3c67a59ee4a7766baecb02e19d9bea3",
+        "bytes": 1753
+      },
+      "media/lua/shared/Translate/CH/Sandbox.json": {
+        "sha256": "e2b1ddfc381e1d5d7e5eba9b3af905c446250444d6583aef1d463eedb723e02f",
+        "bytes": 1879
+      },
+      "media/lua/shared/Translate/CH/Tooltip.json": {
+        "sha256": "53003e2eb5bd7395218d26b9eaad4ab229623baaed59babc65015360b07e3bf4",
+        "bytes": 410
+      },
+      "media/lua/shared/Translate/CN/ContextMenu.json": {
+        "sha256": "586364fdae4c1fb540887edaa2ec919a1f3b0e4b4fcfdccbc5e0bdff477a05f0",
+        "bytes": 69
+      },
+      "media/lua/shared/Translate/CN/IG_UI.json": {
+        "sha256": "501acec4738ec98804ec95a6b9c3829764921e8efb20e21d18af6e47ca5fb8e8",
+        "bytes": 5927
+      },
+      "media/lua/shared/Translate/CN/ItemName.json": {
+        "sha256": "bafdfb2d1b5b90fa68624b5f4713b2d9386917a293536bbb91e23152611d75a3",
+        "bytes": 615
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "dcc1054b4cb1543712989b549634d86ac3c67a59ee4a7766baecb02e19d9bea3",
+        "bytes": 1753
+      },
+      "media/lua/shared/Translate/CN/Sandbox.json": {
+        "sha256": "e2b1ddfc381e1d5d7e5eba9b3af905c446250444d6583aef1d463eedb723e02f",
+        "bytes": 1879
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "53003e2eb5bd7395218d26b9eaad4ab229623baaed59babc65015360b07e3bf4",
+        "bytes": 410
+      },
+      "media/lua/shared/Translate/EN/ContextMenu.json": {
+        "sha256": "347d41262b5d57974d6ca6a95078fa23ca3af98d23e1017a0bfc5a4285de80d0",
+        "bytes": 61
+      },
+      "media/lua/shared/Translate/EN/IG_UI.json": {
+        "sha256": "b51f7220fbd2090602ed68b15547aa4aee14c495682f5f71d687bd6bcf77edc1",
+        "bytes": 5760
+      },
+      "media/lua/shared/Translate/EN/ItemName.json": {
+        "sha256": "5b690e6ed8ada78c9f86d31265ffc33e6f41bdc169ad2b4f2de3450801606088",
+        "bytes": 644
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "616665cda720182b0c7c1d2506587337f4e2381826f1995cec1037aaad4b4405",
+        "bytes": 1777
+      },
+      "media/lua/shared/Translate/EN/Sandbox.json": {
+        "sha256": "1886f49eedffa18cf6688dfece60e1999da6ef912289b6372639c6cf6bfbc02c",
+        "bytes": 1928
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "d9a7f9dd31aa3a01cd7cb2a91301f582a0aff7087adb6b3150fe58cbb4c19ff5",
+        "bytes": 419
+      },
+      "media/lua/client/SQSF/Client.lua": {
+        "sha256": "194872844a7bbad0f6197bc5f70d8b046cd627955337658737469d3f4afa2881",
+        "bytes": 5691
+      },
+      "media/lua/client/SQSF/DeviceView.lua": {
+        "sha256": "be0206295a206196fe0e0a063811220c5881067f8d0504f1d63b596be18cd265",
+        "bytes": 4437
+      },
+      "media/lua/client/SQSF/ManagementWindow.lua": {
+        "sha256": "53ed7640e4fc1e25a997cd688c3db3eb099ac351d287bc14be142dab3f52ecba",
+        "bytes": 22617
+      }
+    }
+  }
+}

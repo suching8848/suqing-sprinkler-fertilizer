@@ -1,6 +1,6 @@
 {
   "title": "蘇清的灌溉养护模组 | SuQing's Irrigation Care",
-  "version": "1.0.1-rc.2",
+  "version": "1.0.1-rc.3+b42.23.0",
   "workshop_id": "3831881094",
   "mod_id": "SuQingSprinklerFertilizer",
   "required_workshop_ids": [
@@ -16,6 +16,13 @@
   "visibility": "public",
   "github": "https://github.com/suching8848/suqing-sprinkler-fertilizer",
   "appid": 108600,
-  "content_tree_sha256": "625d85def6cd8c5d5be73d90bd1ac71ed7cd5378e1c762f7e664571e1266b46f",
-  "verified_at": "2026-11-12T16:25:09.467113+08:00"
+  "content_tree_sha256": "d7fc6270c7b679b78486bda6d14b6e6b7565cfba48a161912752a36dcd2643d6",
+  "verified_at": "2026-11-12T16:25:09.467113+08:00",
+  "current_update_version": "1.0.1-rc.3+b42.23.0",
+  "current_publication": "publishing/42.23.0-3831881094.json",
+  "current_content_tree_sha256": "d7fc6270c7b679b78486bda6d14b6e6b7565cfba48a161912752a36dcd2643d6",
+  "current_mod_versions": {
+    "SuQingSprinklerFertilizer": "1.0.1-rc.3"
+  },
+  "workshop_updated_at_bjt": "2026-12-15 00:18:51"
 }

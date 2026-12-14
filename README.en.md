@@ -1,5 +1,17 @@
 # SuQing’s Irrigation Care Mod / 蘇清的灌溉养护模组
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3831881094 · 1.0.1-rc.3+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3831881094) · [SHA-256](publishing/42.23.0-3831881094.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Includes the irrigation management and resource handling fixes.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 ## 42.22.2 offline compatibility candidate
 
 `1.0.1-rc.2` is a local candidate. The startup check retains B42.21 support and explicitly permits 42.22.2, with the existing Waterpipes source and farming API checks. Preserves all 11 care-pack and residue IDs and schema 3 irrigation records. In-game testing on 42.22.2 is pending. The release notes below cover the published version.
